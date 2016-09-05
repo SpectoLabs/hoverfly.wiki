@@ -5,7 +5,7 @@ If you have any concerns, questions or feedback regarding any of the changes lis
 #v0.9.0
 The key focus of v.0.9.0 is to consolidate. The past several months we've introduced several new features and new data schemas to back these features. Pre v0.9.0, all of these schemas are slightly disparate and make it more complicated to share and import simulations.
 
-##Consolidation
+##Schema consolidation
 In v0.8.1, we introduced a change to the /api/records and the JSON schema, the schema used for importing and exporting data. We changed requests to include a request type field meaning we could have both recordings and templates in the same schema. Now that templates are included in this schema, we want to deprecate the /api/templates endpoint. We believe that all Hoverfly data should exist together. The benefits of this mean that it becomes easier to import all required data to run a simulation as well as making it easier to view and review simulations you have produced.
 
 With that logic, we also plan to remove the /api/delays endpoint and move delays into the same JSON schema that recordings and templates exist in. With this done, Hoverfly will only need one payload.
