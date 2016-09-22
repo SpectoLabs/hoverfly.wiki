@@ -3,7 +3,7 @@ This page is to be used to communicate upcoming changes we intend to introduce t
 If you have any concerns, questions or feedback regarding any of the changes listed below, please get in contact with us using either Github Issues or by posting in Gitter.
 
 #v0.9.0
-The key focus of v.0.9.0 is to consolidate. The past several months we've introduced several new features and new data schemas to back these features. Pre v0.9.0, all of these schemas are slightly disparate and make it more complicated to share and import simulations.
+The key focus of v.0.9.0 is to consolidate several new features we've introduced in the past several months to remove inconsistencies. The key change will be a new data schema to properly integrate these features. Pre v0.9.0, all of these schemas are slightly disparate and make it more complicated to share and import simulations.
 
 ##Schema consolidation
 In v0.8.1, we introduced a change to the /api/records and the JSON schema, the schema used for importing and exporting data. We changed requests to include a request type field meaning we could have both recordings and templates in the same schema. We believe that all Hoverfly data should exist together. The benefits of this mean that it becomes easier to import all required data to run a simulation as well as making it easier to view and review simulations you have produced.
