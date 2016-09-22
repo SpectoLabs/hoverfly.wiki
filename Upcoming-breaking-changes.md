@@ -144,3 +144,100 @@ Recently, we introduced a much simpler style of matching to request templates in
   ]
 }
 ```
+
+## v2 API
+Along with the new unified schema, we will be introducing a new version of the admin API. This API aims to be more simplified while offering the same functionality. Reducing the number of different ways of importing data into Hoverfly and supporting the new schema.
+
+###GET	/api/v2/simulation
+Gets the simulation data currently in Hoverfly in the form of the unified schema.
+###PUT	/api/v2/simulation
+Puts the simulation into Hoverfly and replaces the previous set of data. Accepts the unified schema.
+###DELETE	/api/v2/simulation
+Deletes the simulation in Hoverfly
+###GET	/api/v2/simulation/meta/count
+Gets a count of each of the different types of objects within the data object of the currently loaded simulation.
+```
+{
+	"count": {
+		"all": 3,
+		"recordings": 1,
+		"templates": 1,
+		"delays": 1
+	}
+}
+```
+###GET	/api/v2/hoverfly
+Gets all configuration for the running instance of Hoverfly.
+```
+{
+	"destination": "github.com",
+	"identity": "taggable-hoverfly-name",
+	"middleware": "python ~/middleware.py",
+	"metrics": {
+		"counters": {
+			"capture": 0,
+			"modify": 0,
+			"simulate": 0,
+			"synthesize": 0
+		}
+	},
+	"mode": "simulate"
+}
+```
+###GET	/api/v2/hoverfly/mode
+Gets the current mode for the running instance of Hoverfly.
+```
+{
+	"mode": "simulate"
+}
+```
+###PUT	/api/v2/hoverfly/mode
+Puts the new mode and overwrites current mode`` for the running instance of Hoverfly. This accepts JSON that matches the JSON from the GET request.
+###GET	/api/v2/hoverfly/middleware
+Gets the current middleware for the running instance of Hoverfly.
+```
+{
+	"middleware": "python ~/middleware.py"
+}
+```
+###PUT	/api/v2/hoverfly/middleware
+Puts the new middleware and overwrites current middleware for the running instance of Hoverfly. This accepts JSON that matches the JSON from the GET request.
+###GET	/api/v2/hoverfly/identity
+Gets the current identity for the running instance of Hoverfly. This is a custom used to help identity an instance of Hoverfly.
+```
+{
+	"identity": "taggable-hoverfly-name"
+}
+```
+###PUT	/api/v2/hoverfly/identity
+Puts the new identity and overwrites current identity for the running instance of Hoverfly. This accepts JSON that matches the JSON from the GET request.
+###GET	/api/v2/hoverfly/destination
+Gets the current destination for the running instance of Hoverfly.
+```
+{
+	"metrics": {
+		"counters": {
+			"capture": 0,
+			"modify": 0,
+			"simulate": 0,
+			"synthesize": 0
+		}
+	}
+}
+```
+###PUT	/api/v2/hoverfly/destination
+Puts the new destination and overwrites current destination for the running instance of Hoverfly. This accepts JSON that matches the JSON from the GET request.
+###GET	/api/v2/hoverfly/metrics
+Gets the metrics for the running instance of Hoverfly.
+```
+{
+	"metrics": {
+		"counters": {
+			"capture": 0,
+			"modify": 0,
+			"simulate": 0,
+			"synthesize": 0
+		}
+	}
+}
+```
