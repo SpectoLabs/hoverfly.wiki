@@ -241,3 +241,5 @@ Gets the metrics for the running instance of Hoverfly.
 	}
 }
 ```
+###Current API
+The current API that Hoverfly has, v1, will remain within Hoverfly for several releases alongside the new v2 API. The v1 API will accept the same JSON it already does, but we will update the POST and PUT endpoints to transform the data and call the v2 endpoints. This means that while both v1 and v2 APIs are in Hoverfly, you can import your v1 shaped data into the v1 API and then export using the v2 API to get the new schema.
