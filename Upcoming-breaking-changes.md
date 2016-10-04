@@ -90,7 +90,7 @@ Below is an example of how we expect the new schema to look.
 	"meta": {
 		"hoverflyVersion": "v0.9.0",
 		"schemaVersion": "v1",
-		"timeExported": ""
+		"timeExported": "2016-10-04T16:06:41+01:00"
 	}
 }
 ```
