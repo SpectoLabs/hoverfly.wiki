@@ -88,12 +88,6 @@ Below is an example of how we expect the new schema to look.
 		}
 	},
 	"meta": {
-		"count": {
-			"all": 3,
-			"recordings": 1,
-			"templates": 1,
-			"delays": 1
-		},
 		"hoverflyVersion": "v0.9.0",
 		"schemaVersion": "v1",
 		"timeExported": ""
