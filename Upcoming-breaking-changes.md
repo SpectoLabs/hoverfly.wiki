@@ -81,8 +81,7 @@ Below is an example of how we expect the new schema to look.
 		}],
 		"globalActions": {
 			"delays": [{
-				"requestType": "recording",
-				"path": "/news",
+				"urlPattern": ".",
 				"delay": 2000
 			}]
 		}
